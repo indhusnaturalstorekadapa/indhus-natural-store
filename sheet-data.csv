@@ -1,0 +1,25 @@
+id,section,product_name,unit,mrp,sale_price,image_url,in_stock
+701,Honey,Raw Forest Honey,500g,599,499,,Yes
+702,Honey,Neem Honey,500g,649,549,,Yes
+703,Honey,Tulsi Honey,500g,699,599,,Yes
+101,Dry Fruits,Kaju (Cashew),250g,999,899,,Yes
+102,Dry Fruits,Badam (Almond),250g,899,799,,Yes
+103,Dry Fruits,Pista (Pistachio),250g,1199,1099,,Yes
+104,Dry Fruits,Dates,500g,599,499,,Yes
+105,Dry Fruits,Walnut,250g,1399,1299,,Yes
+201,Special Combos,999 Combo,1 Box,1199,999,,Yes
+202,Special Combos,666 Combo,1 Box,799,666,,Yes
+203,Special Combos,1199 Combo,1 Box,1399,1199,,Yes
+301,Cold Pressed Oils,Coconut Oil,500ml,499,399,,Yes
+302,Cold Pressed Oils,Ground Nut Oil,500ml,449,349,,Yes
+303,Cold Pressed Oils,Sesame Oil,500ml,549,449,,Yes
+304,Cold Pressed Oils,Mustard Oil,500ml,399,299,,Yes
+401,Ghee,Cow Ghee,500ml,899,799,,Yes
+402,Ghee,Buffalo Ghee,500ml,799,699,,Yes
+501,Chocolates,Dubai Kunafa Big,1 piece,1699,1499,,Yes
+502,Chocolates,Birthday Packings,1 Box,699,599,,Yes
+503,Chocolates,Gift Chocolate Boxes,1 Box,999,899,,Yes
+601,Seeds,Pumpkin Seeds,250g,399,299,,Yes
+602,Seeds,Chia Seeds,250g,449,349,,Yes
+603,Seeds,Sabja Seeds,250g,349,249,,Yes
+604,Seeds,Sunflower Seeds,250g,349,249,,Yes
